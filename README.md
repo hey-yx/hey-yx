@@ -4,7 +4,7 @@
 
 <p>
   有洁癖的完美主义者，做独立开发。<br>
-  <sub>A neat-freak perfectionist, building on my own. · <!-- STATS:START -->近 14 天 <strong>37</strong> 次提交 · 7 日活跃 <strong>6</strong> 个仓库<!-- STATS:END --> · <a href="https://gist.github.com/hey-yx">公开 Gist ↗</a></sub>
+  <sub>A neat-freak perfectionist, building on my own. · <!-- STATS:START -->近 14 天 <strong>35</strong> 次提交 · 7 日活跃 <strong>6</strong> 个仓库<!-- STATS:END --> · <a href="https://gist.github.com/hey-yx">公开 Gist ↗</a></sub>
 </p>
 
 <h3>最近在做</h3>
