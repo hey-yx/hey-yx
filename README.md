@@ -4,7 +4,7 @@
 
 <p>
   有洁癖的完美主义者，做独立开发。<br>
-  <sub>A neat-freak perfectionist, building on my own. · <!-- STATS:START -->近 14 天 <strong>56</strong> 次提交 · 7 日活跃 <strong>6</strong> 个仓库<!-- STATS:END --> · <a href="https://gist.github.com/hey-yx">公开 Gist ↗</a></sub>
+  <sub>A neat-freak perfectionist, building on my own. · <!-- STATS:START -->近 14 天 <strong>66</strong> 次提交 · 7 日活跃 <strong>6</strong> 个仓库<!-- STATS:END --> · <a href="https://gist.github.com/hey-yx">公开 Gist ↗</a></sub>
 </p>
 
 <h3>最近在做</h3>
@@ -19,11 +19,11 @@
 <thead><tr><th>日期</th><th>项目</th><th>动态</th></tr></thead>
 <tbody>
 <tr><td><code>12&#8209;21</code></td><td><a href="https://github.com/hey-yx/portfolios/commit/ce7849964d95572b604283cc378edead6991df81">portfolios</a></td><td>样式改为 is:global 提取至 head 避免刷新首帧无样式闪烁</td></tr>
+<tr><td><code>12&#8209;21</code></td><td><a href="https://github.com/hey-yx/ui-specs/commit/d3df78191f5a34b103846891f8d4bce5735b4f7c">UISpecs</a></td><td>新增表单保存与脏状态规范并更新场景路由与防AI味约束</td></tr>
 <tr><td><code>12&#8209;21</code></td><td><a href="https://github.com/hey-yx/portfolios/commit/b4c02b00c951a57d4de56182a2029c60d75bd420">portfolios</a></td><td>新标签页外链移除 noreferrer 仅保留 noopener</td></tr>
 <tr><td><code>12&#8209;21</code></td><td><a href="https://github.com/hey-yx/NameYouLike/commit/e0cea3eaf38d358a4a10b9ef5d00346be3ea592d">NameYouLike</a></td><td>更新命名语料与模式统计</td></tr>
 <tr><td><code>12&#8209;20</code></td><td><a href="https://github.com/hey-yx/allparse/commit/0bedc4ac24bcd28195552c12ce0988186dac6310">allparse</a></td><td>v1.0.12</td></tr>
 <tr><td><code>12&#8209;20</code></td><td><a href="https://github.com/hey-yx/allparse/commit/b0f62b74093add484effe8e78233affafa10029d">allparse</a></td><td>add load more control for task history list</td></tr>
-<tr><td><code>12&#8209;12</code></td><td><a href="https://github.com/hey-yx/NameYouLike/commit/c8be77e40fab4ea18ff56b057d2c23c86664c066">NameYouLike</a></td><td>update naming corpus and add SEO meta tags</td></tr>
 </tbody>
 </table><!-- RECENT:END -->
 
