@@ -4,14 +4,15 @@
 
 <p>
   有洁癖的完美主义者，做独立开发。<br>
-  <sub>A neat-freak perfectionist, building on my own. · <!-- STATS:START -->近 14 天 <strong>66</strong> 次提交 · 7 日活跃 <strong>6</strong> 个仓库<!-- STATS:END --> · <a href="https://gist.github.com/hey-yx">公开 Gist ↗</a></sub>
+  <sub>A neat-freak perfectionist, building on my own. · <!-- STATS:START -->近 14 天 <strong>62</strong> 次提交 · 7 日活跃 <strong>7</strong> 个仓库<!-- STATS:END --> · <a href="https://gist.github.com/hey-yx">公开 Gist ↗</a></sub>
 </p>
 
 <h3>最近在做</h3>
 <!-- ACTIVE:START --><table>
+<tr><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/kmarket">kmarket</a></strong></td><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/tg-24h-watch">tg-24h-watch</a></strong><br><sub>本地运行的 Telegram 群聊意向监听工具，支持多渠道推送与每日汇总</sub></td></tr>
 <tr><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/portfolios">portfolios</a></strong><br><sub>Yongxin Zhang 的个人作品集。展示项目交付、技术文章、工作片段和联系方式。</sub></td><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/ui-specs">UISpecs</a></strong><br><sub>给 AI 用的 UI 设计规范原文库。收官方规范全文，每个页面数值都能定位到文章具体行号。</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/tg-24h-watch">tg-24h-watch</a></strong><br><sub>本地运行的 Telegram 群聊意向监听工具，支持多渠道推送与每日汇总</sub></td><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/reverse-proxy-playbooks">reverse-proxy-playbooks</a></strong><br><sub>面向协议逆向、客户端拟真、出入口分离反代网关、代理池与凭证调度的通用工程实战手册</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/NameYouLike">NameYouLike</a></strong><br><sub>描述你的产品，拿到 8 个能用的英文名和推荐域名。</sub></td><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/ALLParse">ALLParse</a></strong><br><sub>给一条分享链接，返回无水印视频/图集直链。支持抖音、小红书、快手、B站、微博、X/Twitter、YouTube、Instagram、TikTok</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/reverse-proxy-playbooks">reverse-proxy-playbooks</a></strong><br><sub>面向协议逆向、客户端拟真、出入口分离反代网关、代理池与凭证调度的通用工程实战手册</sub></td><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/NameYouLike">NameYouLike</a></strong><br><sub>描述你的产品，拿到 8 个能用的英文名和推荐域名。</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/ALLParse">ALLParse</a></strong><br><sub>给一条分享链接，返回无水印视频/图集直链。支持抖音、小红书、快手、B站、微博、X/Twitter、YouTube、Instagram、TikTok</sub></td><td width="50%"></td></tr>
 </table><!-- ACTIVE:END -->
 
 <h3>最近更新</h3>
