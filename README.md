@@ -4,14 +4,14 @@
 
 <p>
   有洁癖的完美主义者，做独立开发。<br>
-  <sub>A neat-freak perfectionist, building on my own. · <!-- STATS:START -->近 14 天 <strong>17</strong> 次提交 · 7 日活跃 <strong>5</strong> 个仓库<!-- STATS:END --> · <a href="https://gist.github.com/hey-yx">公开 Gist ↗</a></sub>
+  <sub>A neat-freak perfectionist, building on my own. · <!-- STATS:START -->近 14 天 <strong>13</strong> 次提交 · 7 日活跃 <strong>5</strong> 个仓库<!-- STATS:END --> · <a href="https://gist.github.com/hey-yx">公开 Gist ↗</a></sub>
 </p>
 
 <h3>最近在做</h3>
 <!-- ACTIVE:START --><table>
-<tr><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/codebuddy-cli-proxy">codebuddy-cli-proxy</a></strong><br><sub>零第三方依赖、纯 Go 单二进制的 CodeBuddy CLI 2.192.0 纯净反代网关</sub></td><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/turing-feeder">turing-feeder</a></strong><br><sub>基于 Docker + Wine64 的独立 X-Device-Token 定时刷新与多路 HTTP 取票服务 | Standalone Docker + Wine64 X-Device-Token refresh &amp; multi-profile HTTP feeder service</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/ui-specs">UISpecs</a></strong><br><sub>给 AI 用的 UI 设计规范原文库。收官方规范全文，每个页面数值都能定位到文章具体行号。</sub></td><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/kmarket">kmarket</a></strong><br><sub>线上小程序与源码卡密交付平台，基于 Bun + Hono + SQLite 与 React 19 + Vite + Tailwind CSS v4 构建，界面遵循 UISpecs 市集交易套件（Goofish × marketplace-feed-grid × commerce-detail-stage），支付链路接入</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/tg-24h-watch">tg-24h-watch</a></strong><br><sub>本地运行的 Telegram 群聊意向监听工具，支持多渠道推送与每日汇总</sub></td><td width="50%"></td></tr>
+<tr><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/codebuddy-cli-proxy">codebuddy-cli-proxy</a></strong><br><sub>零第三方依赖、纯 Go 单二进制的 CodeBuddy CLI 2.192.0 纯净反代网关</sub></td><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/review-guard">review-guard</a></strong><br><sub>Lightweight live invite-link access control service in Go (Referer, IPv4 region, sticky cookie)</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/turing-feeder">turing-feeder</a></strong><br><sub>基于 Docker + Wine64 的独立 X-Device-Token 定时刷新与多路 HTTP 取票服务 | Standalone Docker + Wine64 X-Device-Token refresh &amp; multi-profile HTTP feeder service</sub></td><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/ui-specs">UISpecs</a></strong><br><sub>给 AI 用的 UI 设计规范原文库。收官方规范全文，每个页面数值都能定位到文章具体行号。</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="./assets/unlock.svg" width="11" height="13" align="absmiddle" alt="公开" /> <strong><a href="https://github.com/hey-yx/kmarket">kmarket</a></strong><br><sub>线上小程序与源码卡密交付平台，基于 Bun + Hono + SQLite 与 React 19 + Vite + Tailwind CSS v4 构建，界面遵循 UISpecs 市集交易套件（Goofish × marketplace-feed-grid × commerce-detail-stage），支付链路接入</sub></td><td width="50%"></td></tr>
 </table><!-- ACTIVE:END -->
 
 <h3>最近更新</h3>
